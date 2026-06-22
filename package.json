@@ -39,12 +39,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pedropaulofernandes/spec-forge.git"
+    "url": "git+https://github.com/pedropaulofernandes88-stack/spec-forge.git"
   },
   "bugs": {
-    "url": "https://github.com/pedropaulofernandes/spec-forge/issues"
+    "url": "https://github.com/pedropaulofernandes88-stack/spec-forge/issues"
   },
-  "homepage": "https://github.com/pedropaulofernandes/spec-forge#readme",
+  "homepage": "https://github.com/pedropaulofernandes88-stack/spec-forge#readme",
   "publishConfig": {
     "access": "public"
   },
