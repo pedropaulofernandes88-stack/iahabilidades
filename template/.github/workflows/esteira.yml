@@ -1,0 +1,32 @@
+name: esteira-sdd
+
+# Gates da esteira SDD. Rodam em cada PR e no push para a branch principal.
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  conformidade:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Auditoria da esteira (frontmatter, links, specs)
+        run: node scripts/audit-esteira.mjs
+
+      - name: Validar diagramas Mermaid
+        run: node scripts/validate-mermaid.mjs
+
+      - name: Matriz de rastreabilidade (AC ↔ task ↔ teste)
+        run: node scripts/trace-matrix.mjs
+
+      - name: Eval de fidelidade spec→código
+        run: node scripts/eval-spec-fidelity.mjs
+
+      # Descomente quando o projeto tiver testes:
+      # - name: Testes (gate executável dos AC)
+      #   run: node --test

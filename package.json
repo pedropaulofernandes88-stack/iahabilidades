@@ -1,0 +1,58 @@
+{
+  "name": "@pedropaulo/spec-forge",
+  "version": "0.1.0",
+  "description": "Template de Spec-Driven Development (SDD) para agentes de IA (Claude Code, Codex, Cursor, Copilot, Gemini, Windsurf). Esteira Lean Inception + DDD + Technical Design Doc + SDD, com skills, templates, matriz de rastreabilidade, métricas DORA e gates de qualidade na CI. Use via npx em qualquer projeto.",
+  "type": "module",
+  "bin": {
+    "spec-forge": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "template",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "sdd",
+    "spec-driven-development",
+    "ddd",
+    "lean-inception",
+    "technical-design-doc",
+    "dora",
+    "traceability",
+    "claude-code",
+    "claude",
+    "codex",
+    "agents-md",
+    "cursor",
+    "copilot",
+    "gemini",
+    "windsurf",
+    "scaffold",
+    "boilerplate",
+    "agent-skills"
+  ],
+  "author": "Pedro Paulo Fernandes",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pedropaulofernandes/spec-forge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pedropaulofernandes/spec-forge/issues"
+  },
+  "homepage": "https://github.com/pedropaulofernandes/spec-forge#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test",
+    "doctor": "node bin/cli.mjs doctor .tmp-scaffold-test",
+    "pack:check": "npm pack --dry-run",
+    "test:scaffold": "node bin/cli.mjs .tmp-scaffold-test --all --force --yes",
+    "prepublishOnly": "node --test && node bin/cli.mjs .tmp-scaffold-test --all --force --yes"
+  }
+}

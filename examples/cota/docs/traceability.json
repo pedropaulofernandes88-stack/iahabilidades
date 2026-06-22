@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-06-22T13:46:53.014Z",
+  "strict": true,
+  "features": [
+    {
+      "feature": "0001-cota-de-uso",
+      "acs": [
+        "AC-1",
+        "AC-2"
+      ],
+      "rows": [
+        {
+          "ac": "AC-1",
+          "task": true,
+          "tests": [
+            "src/domain/cota.test.mjs"
+          ]
+        },
+        {
+          "ac": "AC-2",
+          "task": true,
+          "tests": [
+            "src/domain/cota.test.mjs"
+          ]
+        }
+      ]
+    }
+  ]
+}
