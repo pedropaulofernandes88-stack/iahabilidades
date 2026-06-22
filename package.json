@@ -39,12 +39,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pedropaulofernandes88-stack/spec-forge.git"
+    "url": "git+https://github.com/pedropaulofernandes88-stack/iahabilidades.git"
   },
   "bugs": {
-    "url": "https://github.com/pedropaulofernandes88-stack/spec-forge/issues"
+    "url": "https://github.com/pedropaulofernandes88-stack/iahabilidades/issues"
   },
-  "homepage": "https://github.com/pedropaulofernandes88-stack/spec-forge#readme",
+  "homepage": "https://github.com/pedropaulofernandes88-stack/iahabilidades#readme",
   "publishConfig": {
     "access": "public"
   },
